@@ -14,6 +14,7 @@ Please keep this file intact.
 | https://github.com/nidhinjs/prompt-master | MIT (see below) |
 | https://github.com/ComposioHQ/awesome-claude-skills | No license file published upstream — see repository |
 | https://github.com/hashgraph-online/hol-guard-plugin | Apache-2.0 (bundled at `skills/hol-guard/LICENSE`) |
+| https://github.com/healthvietnam/healthvietnam.com | CC-BY-4.0 (skills docs, methodology dossiers & MCP configs) |
 
 > ⚠️ **ComposioHQ/awesome-claude-skills** did not publish a license file. Without an
 > explicit license, redistribution rights are not formally granted. If you publish this
@@ -103,3 +104,6 @@ SOFTWARE.
 
 The HOL Guard skill is adapted from the upstream Agent Skill. Its Apache-2.0 license is bundled verbatim at `skills/hol-guard/LICENSE`.
 
+## healthvietnam/healthvietnam.com
+
+The `health-vietnam` skill is adapted from https://github.com/healthvietnam/healthvietnam.com (`skills/`, `mcp/configs/`, and public methodology dossiers) under the CC-BY-4.0 license (`https://creativecommons.org/licenses/by/4.0/`).
