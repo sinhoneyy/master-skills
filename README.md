@@ -10,7 +10,7 @@
 
 <h3>The unified skill library for <b>Claude</b>, <b>Codex</b>, <b>Cursor</b>, <b>Antigravity</b> &amp; every AI agent.</h3>
 
-<p><i>2,658 skills · 15 domains · one machine-readable catalog · zero dependencies</i></p>
+<p><i>2,661 skills · 15 domains · one machine-readable catalog · zero dependencies</i></p>
 
 <br />
 
