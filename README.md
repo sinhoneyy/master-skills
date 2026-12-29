@@ -43,7 +43,7 @@ npx skills add sinhoneyy/master-skills
 > **One source of truth for agent skills.** Instead of juggling scattered, inconsistent
 > collections, you get a single clean catalog — deduplicated, domain-organized, and indexed.
 
-Master Skills is a standardized catalog of **2,658 AI-agent skills**, sorted into
+Master Skills is a standardized catalog of **2,661 AI-agent skills**, sorted into
 **15 normalized domains**. Every skill is **runtime-agnostic** — it works with **Claude,
 Codex, Cursor, Antigravity**, and anything else that loads `SKILL.md` skills. Each one has
 a stable id, version, domain, and slash trigger, all described in one authoritative
@@ -115,7 +115,7 @@ installs everywhere:
 
 ### Themed bundles
 
-Prefer a focused set over all 2,658? Install just the role bundle you need (Claude & Antigravity):
+Prefer a focused set over all 2,661? Install just the role bundle you need (Claude & Antigravity):
 
 ```bash
 /plugin install master-skills-security-engineer@master-skills
@@ -135,7 +135,7 @@ Prefer a focused set over all 2,658? Install just the role bundle you need (Clau
 | `master-skills-productivity` | 52 | productivity |
 | `master-skills-mobile-developer` | 14 | mobile |
 
-The full `master-skills` plugin (all 2,658) remains installable on its own.
+The full `master-skills` plugin (all 2,661) remains installable on its own.
 
 ---
 
