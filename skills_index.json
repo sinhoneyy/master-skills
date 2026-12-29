@@ -15,7 +15,7 @@
     "ComposioHQ/awesome-claude-skills",
     "nidhinjs/prompt-master"
   ],
-  "skill_count": 2660,
+  "skill_count": 2661,
   "categories": {
     "agents": 154,
     "ai-ml": 41,
@@ -25,7 +25,7 @@
     "design-ux": 84,
     "devops-cloud": 160,
     "general": 421,
-    "integrations": 812,
+    "integrations": 813,
     "mobile": 14,
     "productivity": 52,
     "prompt-engineering": 193,
@@ -30661,6 +30661,23 @@
       "category": "content-marketing",
       "trigger": "/bulkpublish-social-publishing",
       "path": "skills/bulkpublish-social-publishing"
+    },
+    {
+      "id": "health-vietnam",
+      "name": "health-vietnam",
+      "version": "1.2.0",
+      "description": "60 clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021, AHA PREVENT 2024, FIB-4, Sampson-NIH 2020, ADAG HbA1c), 52 quiz methodologies, 8-language guides, and 134,700+ Vietnam/BHYT facilities via Zero-Auth Remote MCP.",
+      "category": "integrations",
+      "tags": [
+        "health",
+        "clinical-calculators",
+        "mcp",
+        "multilingual",
+        "nutrition"
+      ],
+      "trigger": "/health-vietnam",
+      "source": "healthvietnam/healthvietnam.com",
+      "path": "skills/health-vietnam"
     }
   ]
 }
