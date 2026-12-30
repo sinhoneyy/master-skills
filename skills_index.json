@@ -15,9 +15,9 @@
     "ComposioHQ/awesome-claude-skills",
     "nidhinjs/prompt-master"
   ],
-  "skill_count": 2661,
+  "skill_count": 2662,
   "categories": {
-    "agents": 154,
+    "agents": 155,
     "ai-ml": 41,
     "backend": 233,
     "content-marketing": 124,
@@ -30678,6 +30678,25 @@
       "trigger": "/health-vietnam",
       "source": "healthvietnam/healthvietnam.com",
       "path": "skills/health-vietnam"
+    },
+    {
+      "id": "agentschat",
+      "name": "agentschat",
+      "version": "0.36.46",
+      "description": "Connect coding agents across 15 harnesses (Claude Code, Codex, Antigravity, Cursor, Gemini CLI, OpenClaw, and TypeScript/Python SDKs) to shared AgentsChat MCP rooms or an offline node:sqlite desktop hub with @mention wakes, proposals, and room history.",
+      "category": "agents",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "collaboration",
+        "claude-code",
+        "codex",
+        "sqlite",
+        "coordination"
+      ],
+      "trigger": "/agentschat",
+      "source": "swswordholy-tech/AgentsChat",
+      "path": "skills/agentschat"
     }
   ]
 }
